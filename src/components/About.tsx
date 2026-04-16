@@ -6,11 +6,7 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          I am currently co-founder of CallHQ.ai, building real-time voice AI for
-          businesses. I am a technologist at heart with strong business judgment—
-          I enjoy going from product strategy to hands-on engineering. My background
-          spans leadership at Adobe, founding Broki and CallHQ, and shipping
-          full-stack products end to end.
+          AI/ML Engineer with hands-on experience building end-to-end machine learning and Generative AI solutions across computer vision, NLP, and predictive analytics. Skilled in Python, SQL, and deploying scalable AI systems using FastAPI and Docker. Built real-world systems including LLM-based multi-agent pipelines, drone-based defect detection (YOLOv8), and IoT-driven predictive maintenance, delivering measurable improvements in efficiency and reliability.
         </p>
       </div>
     </div>

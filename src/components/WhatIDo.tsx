@@ -87,20 +87,19 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
 
             <div className="what-content-in">
-              <h3>AI & AUTOMATION</h3>
-              <h4>Workflow Intelligence for Organizations</h4>
+              <h3>AI/ML & GENERATIVE AI</h3>
+              <h4>Building Intelligent Systems</h4>
               <p>
-                AI specialist helping organizations automate workflows—internal ops
-                and customer-facing—so teams ship faster with less manual work.
+                Specialist in machine learning and generative AI—building LLM-based multi-agent pipelines, computer vision systems, and NLP solutions for real-world impact.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">LLMs &amp; agents</div>
-                <div className="what-tags">Workflow design</div>
-                <div className="what-tags">RAG &amp; retrieval</div>
-                <div className="what-tags">Evals &amp; guardrails</div>
-                <div className="what-tags">Integrations</div>
-                <div className="what-tags">Product strategy</div>
+                <div className="what-tags">LLMs &amp; Agents</div>
+                <div className="what-tags">YOLOv8 &amp; CV</div>
+                <div className="what-tags">RAG &amp; Embeddings</div>
+                <div className="what-tags">PyTorch &amp; TensorFlow</div>
+                <div className="what-tags">Transformers</div>
+                <div className="what-tags">Feature Engineering</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -124,21 +123,19 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>BUILD &amp; SCALE</h3>
-              <h4>Shipping AI in Production</h4>
+              <h3>MLOPS &amp; DEPLOYMENT</h3>
+              <h4>Production-Ready AI Systems</h4>
               <p>
-                I build the systems behind it: APIs, data, voice/real-time, and
-                full-stack products—production-ready, not slide decks.
+                Building scalable ML infrastructure: deploying models with FastAPI, managing data pipelines with PySpark, orchestrating with Docker, and ensuring real-time performance at scale.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Node.js</div>
-                <div className="what-tags">Python</div>
-                <div className="what-tags">REST &amp; real-time APIs</div>
-                <div className="what-tags">PostgreSQL</div>
-                <div className="what-tags">MongoDB</div>
-                <div className="what-tags">React</div>
-                <div className="what-tags">Cloud &amp; infra</div>
+                <div className="what-tags">FastAPI</div>
+                <div className="what-tags">Docker &amp; Kubernetes</div>
+                <div className="what-tags">PySpark &amp; BigQuery</div>
+                <div className="what-tags">MLflow</div>
+                <div className="what-tags">Python &amp; SQL</div>
+                <div className="what-tags">Cloud (Azure, GCP)</div>
               </div>
               <div className="what-arrow"></div>
             </div>

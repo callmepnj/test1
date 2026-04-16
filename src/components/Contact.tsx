@@ -11,27 +11,36 @@ const Contact = () => {
             <h4>Connect</h4>
             <p>
               <a
-                href="https://www.linkedin.com/in/akashrmalhotra/"
+                href="https://www.linkedin.com/in/prakashjhaaa/"
                 target="_blank"
                 rel="noreferrer"
                 data-cursor="disable"
               >
-                LinkedIn — akashrmalhotra
+                LinkedIn — prakashjhaaa
+              </a>
+            </p>
+            <p>
+              <a
+                href="mailto:prakashjhaiitism@gmail.com"
+                target="_blank"
+                rel="noreferrer"
+                data-cursor="disable"
+              >
+                Email — prakashjhaiitism@gmail.com
               </a>
             </p>
             <h4>Education</h4>
             <p>
-              PGPWE (MBA), Indian Institute of Management, Lucknow — 2021–2023
+              B.Tech Computer Science & Business Systems, Bharati Vidyapeeth College of Engineering — 2020–2024
             </p>
             <p>
-              B.Tech Computer Science, Manav Rachna Educational Institutions —
-              2009–2013
+              Score: 79%
             </p>
           </div>
           <div className="contact-box">
             <h4>Social</h4>
             <a
-              href="https://github.com/akashrmalhotra"
+              href="https://github.com/callmepnj"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
@@ -40,7 +49,7 @@ const Contact = () => {
               GitHub <MdArrowOutward />
             </a>
             <a
-              href="https://www.linkedin.com/in/akashrmalhotra/"
+              href="https://www.linkedin.com/in/prakashjhaaa/"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
@@ -49,16 +58,7 @@ const Contact = () => {
               LinkedIn <MdArrowOutward />
             </a>
             <a
-              href="https://www.youtube.com/@Leftbraincoder"
-              target="_blank"
-              rel="noreferrer"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              YouTube <MdArrowOutward />
-            </a>
-            <a
-              href="https://www.instagram.com/leftbraincoder/"
+              href="https://www.instagram.com/prakash.pnj/"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
@@ -66,10 +66,37 @@ const Contact = () => {
             >
               Instagram <MdArrowOutward />
             </a>
+            <a
+              href="https://x.com/callmepnj"
+              target="_blank"
+              rel="noreferrer"
+              data-cursor="disable"
+              className="contact-social"
+            >
+              Twitter (X) <MdArrowOutward />
+            </a>
+            <a
+              href="tel:8340557350"
+              target="_blank"
+              rel="noreferrer"
+              data-cursor="disable"
+              className="contact-social"
+            >
+              Phone <MdArrowOutward />
+            </a>
+            <a
+              href="mailto:prakashjhaiitism@gmail.com"
+              target="_blank"
+              rel="noreferrer"
+              data-cursor="disable"
+              className="contact-social"
+            >
+              Email <MdArrowOutward />
+            </a>
           </div>
           <div className="contact-box">
             <h2>
-              Designed and Developed <br /> by <span>Akash Malhotra</span>
+              Designed and Developed <br /> by <span>Prakash Nandan Jha</span>
             </h2>
             <h5>
               <MdCopyright /> 2026
